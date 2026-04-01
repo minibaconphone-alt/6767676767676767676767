@@ -5,6 +5,9 @@ local SoundService = game:GetService("SoundService")
 local StarterGui = game:GetService("StarterGui")
 local HttpService = game:GetService("HttpService")
 
+local player = game.Player.LocalPlayer.Character.Humanoid---
+player.walkSpeed = 1000 ---
+
 local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
 local Window = WindUI:CreateWindow({
     Title = "nondahub",
